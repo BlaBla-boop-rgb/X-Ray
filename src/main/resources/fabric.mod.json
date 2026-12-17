@@ -1,0 +1,20 @@
+{
+	"schemaVersion": 1,
+	"id": "orevision",
+	"version": "${version}",
+	"name": "Ore Vision",
+	"description": "Zeigt Erze unter der Erde als farbige Umrisse durch Wände. Steuerung mit /ores.",
+	"authors": ["Du"],
+	"license": "CC0-1.0",
+	"icon": "assets/orevision/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": ["dev.orevision.OreVisionClient"]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
